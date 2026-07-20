@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "163205802752",
+    "project_id": "mindfulmoneyapp-594d1",
+    "storage_bucket": "mindfulmoneyapp-594d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163205802752:android:60a1646ea7c8e70faf21e5",
+        "android_client_info": {
+          "package_name": "com.example.mindfulmoney"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc0GjwiZRJ-aqPpln0P8_A2ywSGXbt1JU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163205802752:android:853273decf90a1ddaf21e5",
+        "android_client_info": {
+          "package_name": "com.example.mindfulmoney_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc0GjwiZRJ-aqPpln0P8_A2ywSGXbt1JU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:163205802752:android:3bd2f41f60073b64af21e5",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDc0GjwiZRJ-aqPpln0P8_A2ywSGXbt1JU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
